@@ -1,0 +1,9 @@
+streamlit
+yfinance
+pandas
+sendgrid
+apscheduler
+plotly
+requests
+python-dotenv
+supabase
